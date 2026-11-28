@@ -1,8 +1,8 @@
 # Black Friday Deal Board
 
-![Black Friday Deal Finder](https://make.fun/badge/black-friday-deal-finder-01.svg)
-![Rank](https://make.fun/badge/black-friday-deal-finder-01/Abdududu/black-friday-deal-finder-01-v1/rank.svg)
-![Reward](https://make.fun/badge/black-friday-deal-finder-01/Abdududu/black-friday-deal-finder-01-v1/reward.svg)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Abdududu/black-friday-deal-finder-01-v1/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Abdududu/black-friday-deal-finder-01-v1/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A deal finder for Black Friday and Cyber Monday 2026: **36 verified deals** from Amazon, Best Buy, Target, Walmart and B&H Photo, each with its store link, sale price, usual price, discount and the time the price was checked.
 
